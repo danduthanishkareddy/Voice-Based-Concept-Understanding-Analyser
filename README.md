@@ -89,6 +89,11 @@ Upload an audio file to receive the transcript, concept understanding score, sem
 This application helps educators, trainers, and students automatically assess spoken concept explanations using Artificial Intelligence, Natural Language Processing, and Speech Processing techniques.
 
 ---
+## 🚀 Demo
+
+[Click here to view the live demo](https://drive.google.com/file/d/1iD6i3vWVaa5YcC5fvQMufsnuKED9X93T/view?usp=drive_link)
+
+---
 
 ## 👨‍💻 Author
 
