@@ -105,6 +105,4 @@ This application helps educators, trainers, and students automatically assess sp
 | **Nandhini Kadiyala** | 📝 Documentation Preparation, Output Verification & Presentation Support |
 | **Padmavathi Doragalla** | 🎥 Project Demonstration Support, Report Checking & Final Review |
 
----
-
 🎓 **Google Cloud GenAI Project**
