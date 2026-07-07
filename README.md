@@ -95,6 +95,12 @@ This application helps educators, trainers, and students automatically assess sp
 
 ---
 
-## 👨‍💻 Author
+👥 Project Team
 
 **Dandu Thanishka Reddy**
+**Avula Nandini**
+**Chittboina Gangothri**
+**Padmavathi Doragalla**
+**Nandhini Kadiyala**
+
+🎓 Google Cloud GenAI Project
