@@ -95,12 +95,12 @@ This application helps educators, trainers, and students automatically assess sp
 
 ---
 
-👥 Project Team
+## 👥 Project Team
 
-**Dandu Thanishka Reddy**
-**Avula Nandini**
-**Chittboina Gangothri**
-**Padmavathi Doragalla**
+**Dandu Thanishka Reddy**  
+**Avula Nandini**  
+**Chittboina Gangothri**  
+**Padmavathi Doragalla**  
 **Nandhini Kadiyala**
 
-🎓 Google Cloud GenAI Project
+## 🎓 Google Cloud GenAI Project
