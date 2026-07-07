@@ -100,10 +100,10 @@ This application helps educators, trainers, and students automatically assess sp
 | 👤 Team Member | 🎯 Contribution |
 |----------------|-----------------|
 | **Dandu Thanishka Reddy** | 👑 Team Lead, Project Planning, Streamlit UI Development, AI Integration, Source Code Integration, GitHub Repository Management, Final Testing & Demo Preparation |
-| **Avula Nandini** | Requirement Analysis, Brainstorming Support & Documentation Assistance |
-| **Chittiboina Gangothri** | Project Design Support, Workflow Preparation & Testing Support |
-| **Nandhini Kadiyala** | Documentation Preparation, Output Verification & Presentation Support |
-| **Padmavathi Doragalla** | Project Demonstration Support, Report Checking & Final Review |
+| **Avula Nandini** | 📋 Requirement Analysis, Brainstorming Support & Documentation Assistance |
+| **Chittiboina Gangothri** | 🧩 Project Design Support, Workflow Preparation & Testing Support |
+| **Nandhini Kadiyala** | 📝 Documentation Preparation, Output Verification & Presentation Support |
+| **Padmavathi Doragalla** | 🎥 Project Demonstration Support, Report Checking & Final Review |
 
 ---
 
